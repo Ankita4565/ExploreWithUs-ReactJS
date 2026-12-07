@@ -1,0 +1,113 @@
+    .adventure-gallery {
+        padding: 90px 8%;
+        background: #183b2b;
+        color: #f4f5ef;
+    }
+
+    .adventure-heading {
+        text-align: center;
+        max-width: 750px;
+        margin: 0 auto 55px;
+    }
+
+    .adventure-heading span {
+        color: #c5a66a;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
+    .adventure-heading h2 {
+        font-size: 38px;
+        margin: 15px 0;
+        font-weight: 800;
+    }
+
+    .adventure-heading p {
+        color: #d0d9cf;
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .adventure-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .adventure-card {
+        background: #244b37;
+        border-radius: 16px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .adventure-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    }
+
+    .adventure-image {
+        width: 99%;
+        height: 280px;
+        overflow: hidden;
+        background: #183b2b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .adventure-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        transition: transform 0.4s ease;
+    }
+
+    .adventure-card:hover .adventure-image img {
+        transform: scale(1.03);
+    }
+
+    .adventure-info {
+        padding: 25px;
+    }
+
+    .adventure-info span {
+        color: #d3b477;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    .adventure-info h3 {
+        font-size: 22px;
+        margin: 12px 0;
+        color: #ffffff;
+    }
+
+    .adventure-info p {
+        color: #d0d9cf;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    @media (max-width: 700px) {
+        .adventure-gallery {
+            padding: 65px 20px;
+        }
+
+        .adventure-heading h2 {
+            font-size: 29px;
+        }
+
+        .adventure-grid {
+            grid-template-columns: 1fr;
+            gap: 22px;
+        }
+
+        .adventure-image {
+            height: 240px;
+        }
+    }

@@ -1,0 +1,217 @@
+
+.abhyas-mohim {
+    padding: 90px 8%;
+    background: #f4f5ef;
+    color: #183b2b;
+}
+
+/* Heading */
+.abhyas-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.abhyas-heading span {
+    color: #718c63;
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.abhyas-heading h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.abhyas-tagline {
+    color: #8b7040;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+/* Introduction */
+.abhyas-intro {
+    max-width: 950px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.abhyas-intro p {
+    font-size: 17px;
+    line-height: 2;
+    color: #526458;
+    margin-bottom: 18px;
+}
+
+/* Information cards */
+.abhyas-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.abhyas-card {
+    background: #fff;
+    padding: 35px 25px;
+    border-radius: 16px;
+    border: 1px solid #e1e8dc;
+    box-shadow: 0 8px 25px rgba(25, 55, 35, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.abhyas-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(25, 55, 35, 0.12);
+}
+
+.abhyas-card h3 {
+    font-size: 21px;
+    color: #244c35;
+    margin-bottom: 18px;
+}
+
+.abhyas-card p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #68776c;
+}
+
+/* Highlight */
+.abhyas-highlight {
+    max-width: 900px;
+    margin: 65px auto 0;
+    padding: 30px;
+    text-align: center;
+    background: #1c3b2b;
+    color: #e9f2df;
+    border-radius: 14px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+    .abhyas-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .abhyas-mohim {
+        padding: 60px 20px;
+    }
+
+    .abhyas-heading h2 {
+        font-size: 29px;
+    }
+
+    .abhyas-tagline {
+        font-size: 16px;
+    }
+
+    .abhyas-intro p {
+        font-size: 15px;
+        line-height: 1.9;
+        text-align: left;
+    }
+
+    .abhyas-cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .abhyas-highlight {
+        font-size: 16px;
+        padding: 22px;
+        margin-top: 40px;
+    }
+}
+
+/* Abhyas Mohim Photo Gallery */
+
+.mohim-gallery {
+    margin-top: 80px;
+}
+
+.mohim-gallery-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.mohim-gallery-heading span {
+    color: #8b7040;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.mohim-gallery-heading h3 {
+    font-size: 29px;
+    color: #244c35;
+    margin: 12px 0;
+}
+
+.mohim-gallery-heading p {
+    color: #68776c;
+    font-size: 15px;
+}
+
+.mohim-gallery-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    grid-template-rows: 200px 200px;
+    gap: 18px;
+}
+
+.mohim-photo {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.featured-photo {
+    grid-row: span 2;
+}
+
+.mohim-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    image-rendering: auto;
+    transition: transform 0.5s ease;
+}
+.mohim-photo:hover img {
+    transform: scale(1.07);
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .mohim-gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 220px 160px 160px;
+    }
+
+    .featured-photo {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .mohim-gallery-heading h3 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 450px) {
+    .mohim-gallery-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, 220px);
+    }
+
+    .featured-photo {
+        grid-column: span 1;
+    }
+}

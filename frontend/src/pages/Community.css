@@ -1,0 +1,52 @@
+.community-page {
+    min-height: 85vh;
+    padding: 100px 8%;
+    text-align: center;
+    background: linear-gradient(
+        rgba(8, 25, 20, 0.85),
+        rgba(8, 25, 20, 0.9)
+    );
+    color: white;
+}
+
+.community-page h1 {
+    font-size: 52px;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+}
+
+.community-page p {
+    font-size: 18px;
+    color: #d4dfd8;
+    letter-spacing: 1px;
+}
+
+.community-tag {
+    display: inline-block;
+    color: #b6d99b;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.community-page h1 {
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.community-explore-btn {
+    margin-top: 30px;
+    padding: 14px 28px;
+    border: 1px solid #b6d99b;
+    border-radius: 30px;
+    background: transparent;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.community-explore-btn:hover {
+    background: #b6d99b;
+    color: #10251b;
+}
