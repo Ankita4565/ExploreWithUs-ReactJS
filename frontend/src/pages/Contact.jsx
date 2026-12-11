@@ -19,10 +19,27 @@ const Contact = () => {
         });
     };
 
-    const handleSubmit = (e) => {
-        e.preventDefault();
+    
+const handleSubmit = async (e) => {
+    e.preventDefault();
 
-        alert('Thank you for contacting TrekVista!');
+    try {
+        const response = await fetch('http://localhost:5000/api/contact', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(formData)
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            alert(data.message || 'Failed to send message');
+            return;
+        }
+
+        alert(data.message);
 
         setFormData({
             name: '',
@@ -31,7 +48,13 @@ const Contact = () => {
             subject: '',
             message: ''
         });
-    };
+
+    } catch (error) {
+        console.error('Contact Error:', error);
+        alert('Unable to connect to server!');
+    }
+};
+
 
     return (
         <div className="contact-page">

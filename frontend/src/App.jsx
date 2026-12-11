@@ -17,13 +17,14 @@ import ManageTreks from './pages/ManageTreks'
 
 import { Routes, Route, useLocation } from 'react-router-dom'
 
-import MyBookings from './pages/MyBookings' 
+import MyBookings from './pages/MyBookings'
 import ManageUsers from './pages/ManageUsers'
 import ManageBookings from './pages/ManageBookings'
 
 import ProtectedRoute from './components/ProtectedRoute'
 import AdminProtectedRoute from './components/AdminProtectedRoute'
 import Community from './pages/Community'
+import ContactMessages from './pages/ContactMessages';
 
 function App() {
     const location = useLocation()
@@ -32,7 +33,8 @@ function App() {
         '/admin-dashboard',
         '/manage-treks',
         '/manage-users',
-        '/manage-bookings'
+        '/manage-bookings',
+        '/contact-messages'
     ].includes(location.pathname)
 
     return (
@@ -118,6 +120,15 @@ function App() {
                 />
 
                 <Route path="/community" element={<Community />} />
+
+                <Route
+                    path="/contact-messages"
+                    element={
+                        <AdminProtectedRoute>
+                            <ContactMessages />
+                        </AdminProtectedRoute>
+                    }
+                />
 
             </Routes>
         </>

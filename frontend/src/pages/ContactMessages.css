@@ -1,0 +1,79 @@
+
+.contact-messages-page {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f4f7f2;
+}
+
+.contact-messages-page h1 {
+    color: #183b2b;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.contact-messages-page > p {
+    color: #77847a;
+    margin-bottom: 25px;
+}
+
+.message-card {
+    background: #ffffff;
+    padding: 24px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e9e2;
+    box-shadow: 0 4px 14px rgba(24, 59, 43, 0.06);
+}
+
+.message-card h3 {
+    color: #183b2b;
+    font-size: 19px;
+    margin: 0 0 18px;
+}
+
+.message-card p {
+    color: #59675e;
+    line-height: 1.6;
+    margin: 9px 0;
+    overflow-wrap: anywhere;
+}
+
+.message-card strong {
+    color: #244b37;
+}
+
+.message-card button {
+    padding: 10px 17px;
+    margin: 14px 10px 0 0;
+    border: none;
+    border-radius: 7px;
+    background: #244b37;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.message-card button:hover {
+    background: #c5a66a;
+    color: #183b2b;
+}
+
+.message-card button:last-child {
+    background: #a94442;
+    color: white;
+}
+
+.message-card button:last-child:hover {
+    background: #873431;
+}
+
+@media (max-width: 600px) {
+    .contact-messages-page {
+        padding: 18px;
+    }
+
+    .message-card {
+        padding: 18px;
+    }
+}

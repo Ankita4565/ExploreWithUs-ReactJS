@@ -133,7 +133,7 @@ function ManageBookings() {
             <main className="manage-bookings-content">
 
                 <h1>Booking Overview</h1>
-                <p>Track and manage all TrekVista bookings.</p>
+                <p>Track and manage all ExplorewithUs bookings.</p>
 
                 {/* Booking Statistics */}
 

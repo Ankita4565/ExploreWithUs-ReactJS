@@ -200,7 +200,7 @@ const Booking = () => {
 
                 <h1>Book Your Trek</h1>
 
-                <p>Get ready for your next adventure with TrekVista!</p>
+                <p>Get ready for your next adventure with ExplorewithUs!</p>
 
                 <form onSubmit={handleSubmit}>
 

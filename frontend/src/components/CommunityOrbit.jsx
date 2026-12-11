@@ -18,7 +18,6 @@ const CommunityOrbit = () => {
                 src={photo1}
                 alt="ExploreWithUs adventure"
             />
-
             <div className="experience-overlay"></div>
 
             <div className="experience-content">

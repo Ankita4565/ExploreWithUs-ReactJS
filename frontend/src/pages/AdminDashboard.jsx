@@ -1,6 +1,9 @@
 
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import AdminSidebar from '../components/AdminSidebar';
+import { LayoutDashboard } from 'lucide-react';
+import './AdminDashboard.css';
 
 import {
     LogOut,
@@ -24,81 +27,71 @@ function AdminDashboard() {
     return (
         <div className="admin-dashboard">
 
-            <header className="admin-header">
+            <AdminSidebar onLogout={handleLogout} />
 
-                <h2>
-                    <Mountain size={25} />
-                    TrekVista Admin
-                </h2>
+            <main className="admin-main">
 
-                <button onClick={handleLogout}>
-                    <LogOut size={18} />
-                    Logout
-                </button>
+                <header className="admin-topbar">
+                    <div>
+                        <h2>Admin Dashboard</h2>
+                        <p>Welcome back, {user?.fullName || 'Admin'}!</p>
+                    </div>
 
-            </header>
+                    <div className="admin-profile">
+                        <LayoutDashboard size={20} />
+                        <span>Administrator</span>
+                    </div>
+                </header>
 
-            <main className="admin-content">
-
-                <h1>Welcome, {user?.fullName || 'Admin'}!</h1>
-
-                <p>
-                    Manage your trekking website from here.
-                </p>
-
-                <div className="admin-action-card">
-
-                    <PlusCircle size={35} />
-
-                    <h3>Manage Treks</h3>
-
+                <section className="dashboard-welcome">
+                    <h1>Welcome to ExploreWithUs Admin Panel!</h1>
                     <p>
-                        Add new treks, update trek details
-                        and manage existing treks.
+                        Manage your treks, users, bookings and contact messages
+                        from one place.
                     </p>
+                </section>
 
-                    <button onClick={() => navigate('/manage-treks')}>
-                        Manage Treks
-                    </button>
+                <section className="dashboard-overview">
+                    <h2>Quick Overview</h2>
 
-                </div>
+                    <div className="overview-grid">
 
-                <div className="admin-action-card">
+                        <div className="overview-card">
+                            <h3>Manage Treks</h3>
+                            <p>Add and update trekking destinations.</p>
+                            <button onClick={() => navigate('/manage-treks')}>
+                                View Treks
+                            </button>
+                        </div>
 
-                    <Users size={35} />
+                        <div className="overview-card">
+                            <h3>Manage Users</h3>
+                            <p>View and manage registered users.</p>
+                            <button onClick={() => navigate('/manage-users')}>
+                                View Users
+                            </button>
+                        </div>
 
-                    <h3>Manage Users</h3>
+                        <div className="overview-card">
+                            <h3>Manage Bookings</h3>
+                            <p>Track all trek reservations.</p>
+                            <button onClick={() => navigate('/manage-bookings')}>
+                                View Bookings
+                            </button>
+                        </div>
 
-                    <p>
-                        View all registered users, manage user details
-                        and track their bookings.
-                    </p>
+                        <div className="overview-card">
+                            <h3>Contact Messages</h3>
+                            <p>Read messages submitted by visitors.</p>
+                            <button onClick={() => navigate('/contact-messages')}>
+                                View Messages
+                            </button>
+                        </div>
 
-                    <button onClick={() => navigate('/manage-users')}>
-                        Manage Users
-                    </button>
-
-                </div>
-
-                <div className="admin-action-card">
-
-                    <CalendarDays size={35} />
-
-                    <h3>Manage Bookings</h3>
-
-                    <p>
-                        View all trek bookings, track booking status
-                        and manage reservations.
-                    </p>
-
-                    <button onClick={() => navigate('/manage-bookings')}>
-                        Manage Bookings
-                    </button>
-
-                </div>
+                    </div>
+                </section>
 
             </main>
-
         </div>
     );
 }

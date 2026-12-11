@@ -63,7 +63,7 @@ const MyBookings = () => {
             {/* Page Header */}
             <div className="bookings-header">
                 <div>
-                    <p className="bookings-subtitle">TREKVISTA • YOUR JOURNEY</p>
+                    <p className="bookings-subtitle">ExplorewithUs • YOUR JOURNEY</p>
                     <h1>My Bookings</h1>
                     <p className="bookings-description">
                         Manage your trekking adventures and explore your upcoming journeys.
@@ -155,7 +155,7 @@ const MyBookings = () => {
                                     ) : (
                                         <div className="booking-image-placeholder">
                                             <span>⛰</span>
-                                            <p>TrekVista Adventure</p>
+                                            <p>ExplorewithUs Adventure</p>
                                         </div>
                                     )}
 

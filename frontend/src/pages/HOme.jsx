@@ -29,7 +29,7 @@ const HOme = () => {
 
             <p className="hero-description">
               Discover breathtaking trails, beautiful landscapes
-              and unforgettable adventures with TrekVista.
+              and unforgettable adventures with ExplorewithUs.
             </p>
 
             <div className="hero-actions">
